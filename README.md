@@ -301,3 +301,8 @@ Existing copyrighted promotional posters are used for a private educational demo
 - The Batman: https://www.rottentomatoes.com/m/the_batman
 
 Additional reference posters and cinema listings were carried over from the supplied CineBook-Frontend project. No additional image licence verification was performed.
+
+## CI/CD Automation
+
+Jenkins automatically builds, tests and deploys
+CineBook when changes are pushed to GitHub.
