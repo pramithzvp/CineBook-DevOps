@@ -306,3 +306,9 @@ Additional reference posters and cinema listings were carried over from the supp
 
 Jenkins automatically builds, tests and deploys
 CineBook when changes are pushed to GitHub.
+
+## Azure Cloud Deployment
+
+CineBook uses Terraform to provision Azure infrastructure
+and Jenkins to automate Docker-based deployments to Azure
+using Azure Run Command.
