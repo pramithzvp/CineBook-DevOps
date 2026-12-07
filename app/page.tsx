@@ -278,7 +278,7 @@ export default function Home(){
           <div className="cinema-section-header">
             <div className="cinema-heading-copy">
               <div className="cinema-kicker"><span><Ticket size={14}/> ON THE BIG SCREEN</span><span className="cinema-film-count">{cinemaFilms.length} {cinemaFilms.length===1?'film':'films'}</span></div>
-              <h1 id="cinema-heading">Now <span>Showing.</span></h1>
+              <h1 id="cinema-heading">Now <span>Showing.1.0</span></h1>
               <p>Your next cinema night starts here.</p>
             </div>
             <button className="cinema-explore-button" onClick={()=>{resetFilters();navigate('movies');}}>Explore all movies <ArrowUpRight size={18}/></button>
