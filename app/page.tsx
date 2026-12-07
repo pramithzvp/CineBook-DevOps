@@ -503,7 +503,7 @@ export default function Home(){
         <Tabs value={tab} onValueChange={navigate}>
           <div className="navrow">
             <TabsList className="navtabs">
-              <TabsTrigger value="now-showing"><Ticket size={17}/>Now Showing</TabsTrigger>
+              <TabsTrigger value="now-showing"><Ticket size={17}/>Now Showing 1</TabsTrigger>
               <TabsTrigger value="movies"><Film size={17}/>Movies</TabsTrigger>
               <TabsTrigger value="cinemas"><Building2 size={17}/>Cinemas</TabsTrigger>
               <TabsTrigger value="saved"><Heart size={17}/>Saved{saved.length>0&&<span className="count">{saved.length}</span>}</TabsTrigger>
